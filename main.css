@@ -1,0 +1,228 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.lord.exe{
+  font-family: "Rubik", sans-serif;
+}
+
+
+.contaener {
+  margin: 0 auto;
+  width: 1280px;
+}
+
+.wrapper {
+  background-color: #3e8989;
+}
+
+.box {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  padding-block: 25px;
+}
+
+ul {
+  list-style-type: none;
+}
+.list {
+  display: flex;
+  gap: 79px;
+  font-family: sans-serif;
+  align-items: center ;
+}
+
+.lol{
+  font-weight: 500;
+}
+
+.lol:hover {
+  cursor: pointer;
+border-bottom:  2px  solid      white;
+
+}
+
+
+
+
+
+input {
+  border: none;
+  padding: 10px;
+  border-radius: 20px 0px 0px 20px;
+}
+
+.lol4{
+  display: flex;
+  
+}
+
+.aaa {
+  padding-block: 9px;
+  padding-inline: 14px;
+  border-radius: 0px 20px 20px 0px;
+  border: none;
+}
+
+
+.tou {
+  padding-top: 305px;
+  padding-bottom: 297px;
+  font-family: "Rubik", sans-serif;
+  text-align: center;
+  background-image: url("./imgs/pic.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  
+  h1 {
+    font-size: 40px;
+    font-weight: 700;
+    font-family: sans-serif;
+  }
+  .aaa {
+    background-color: #295E5E;
+    
+    
+    border: none;
+    border-radius: 10px;
+    font-size: 35px;
+    
+    font-weight: 700;
+  
+    
+  }
+
+  h2{
+    font-weight: 400;
+    font-size: 50px;
+    color: white;
+  }
+
+
+
+.yuupi{
+padding-block : 14px;
+padding-inline: 77px;
+border-radius: 30px;
+border: none;
+background-color: #B4436C;
+color: white;
+
+
+
+}
+
+}
+.oioi{
+
+border: 1px solid none;
+width: 400px;
+}
+
+
+
+
+
+.gol{
+  font-weight: 600;
+  font-size: 40px;
+  text-align: center;
+  margin: 50px;
+  color: #3E8989;
+    font-family: "Rubik", sans-serif;
+}
+
+.pop{
+  display: flex;
+gap: 20px;
+
+}
+
+
+
+.mul{
+  font-weight: 600;
+font-size: 40px;
+    font-family: "Rubik", sans-serif;
+    margin: 97px;
+    text-align: center;
+    color: #3E8989;
+}
+
+.wrap{
+  gap: 20px;
+  display: flex; 
+text-align: center;
+margin: 100px;
+
+}
+.jki{
+   font-family: "Rubik", sans-serif;
+  font-weight: 600;
+  font-size: 24px;
+} 
+.jki:hover{
+color: #B4436C;
+ 
+}
+
+
+
+.hov{
+padding-block: 30px;
+
+}
+
+h6{
+    font-family: "Rubik", sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+  color: #3E8989;
+}
+
+
+
+
+.hou{
+      font-family: "Rubik", sans-serif;
+      font-size: 20px;
+      font-weight: 400;
+}
+
+
+.top{
+  display: flex;
+  margin: 50px;
+justify-content: space-between;
+}
+
+.border{
+  border: 2px solid none;
+}
+
+
+.sans{
+  padding-block: 40px;
+
+  
+
+
+  background-color: #3E8989;
+  color: #ffffff;
+   font-family: "Rubik", sans-serif;
+  font-weight: 500;
+
+}
+.hiro{
+  gap: 30px; 
+   text-align: center;
+  display: flex;
+}
+
+
+form{
+list-style-type: none;
+}
